@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/reset-sessions",
+      "schedule": "0 2 * * *"
+    }
+  ]
+}
